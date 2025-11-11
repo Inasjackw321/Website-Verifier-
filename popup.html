@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Verifier</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔒 Website Verifier</h1>
+    </header>
+
+    <div class="url-display">
+      <label>Current URL:</label>
+      <div id="currentUrl" class="url-text">Loading...</div>
+    </div>
+
+    <div class="verification-section">
+      <h2>Security Checks</h2>
+
+      <div class="check-item">
+        <div class="check-label">
+          <span class="icon" id="httpsIcon">⏳</span>
+          <span>HTTPS/SSL</span>
+        </div>
+        <div id="httpsStatus" class="status-text">Checking...</div>
+      </div>
+
+      <div class="check-item">
+        <div class="check-label">
+          <span class="icon" id="certificateIcon">⏳</span>
+          <span>Certificate Valid</span>
+        </div>
+        <div id="certificateStatus" class="status-text">Checking...</div>
+      </div>
+
+      <div class="check-item">
+        <div class="check-label">
+          <span class="icon" id="mixedContentIcon">⏳</span>
+          <span>Mixed Content</span>
+        </div>
+        <div id="mixedContentStatus" class="status-text">Checking...</div>
+      </div>
+
+      <div class="check-item">
+        <div class="check-label">
+          <span class="icon" id="cookiesIcon">⏳</span>
+          <span>Cookies</span>
+        </div>
+        <div id="cookiesStatus" class="status-text">Checking...</div>
+      </div>
+    </div>
+
+    <div class="overall-status" id="overallStatus">
+      <div class="status-badge analyzing">Analyzing...</div>
+    </div>
+
+    <div class="details-section">
+      <h3>Details</h3>
+      <div id="detailsContent" class="details-content">
+        Analyzing website security...
+      </div>
+    </div>
+
+    <button id="refreshBtn" class="refresh-btn">🔄 Refresh Analysis</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
